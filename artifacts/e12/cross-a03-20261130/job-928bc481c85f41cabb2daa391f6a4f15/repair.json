@@ -1,0 +1,49 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-928bc481c85f41cabb2daa391f6a4f15",
+  "trace_id": "trace-af4270c440cf44c6ace867389179c2e5",
+  "kind": "repair",
+  "commit": "f863c2deff1bd95e56f1578b872ae6aa26e3bfc8",
+  "status": "SUCCEEDED",
+  "data": {
+    "edits": [
+      {
+        "target": "main.o",
+        "dependency": "include/token.h",
+        "style": "direct"
+      },
+      {
+        "target": "main.o",
+        "dependency": "include/util.h",
+        "style": "direct"
+      },
+      {
+        "target": "parser.o",
+        "dependency": "include/config.h",
+        "style": "direct"
+      },
+      {
+        "target": "parser.o",
+        "dependency": "include/token.h",
+        "style": "direct"
+      }
+    ],
+    "input_report": {
+      "uri": "artifact://job-928bc481c85f41cabb2daa391f6a4f15/incremental-check.json",
+      "sha256": "7723367bf41b71ef95c90e4e25dc7888ce6ebe7358a79c9bd032763198813990",
+      "bytes": 3535
+    }
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-928bc481c85f41cabb2daa391f6a4f15/candidate.patch",
+      "sha256": "2255dd7b1932ad08eca79164beef3db8789a9b253c42690ef4f817d51facd1fc",
+      "bytes": 655
+    },
+    {
+      "uri": "artifact://job-928bc481c85f41cabb2daa391f6a4f15/repair-plan.json",
+      "sha256": "1ba110950e3afc293f6dec89db137f7cc752b0caf96a9506e2266a2465bdfcfb",
+      "bytes": 375
+    }
+  ]
+}
