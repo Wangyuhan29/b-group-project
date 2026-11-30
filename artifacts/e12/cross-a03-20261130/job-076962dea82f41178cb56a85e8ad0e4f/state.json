@@ -1,0 +1,8 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-076962dea82f41178cb56a85e8ad0e4f",
+  "status": "SUCCEEDED",
+  "idempotency_key": "a03-241250061-20261130-094036.OniYp0-cross-01",
+  "request_hash": "0b3a8a7e297ba8a24d60924e828c0e8924750db7aada81dd4e98fddecf475912",
+  "trace_id": "trace-0f5d540c64f94d4ea5b00a06175c8915"
+}
