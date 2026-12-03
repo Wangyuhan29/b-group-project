@@ -1,0 +1,79 @@
+{
+  "status": "SUCCEEDED",
+  "detector": "DRAFT_TEACHING_REPLAY",
+  "trace_id": "e6-b-225dafcf0f7b47349b402d4f75eda845",
+  "candidate_source": "Manual model response replay; no model/API call in this command",
+  "candidate_sha256": "0a86bb9f7545a5efaaacbf31991c3afd7a4d294442c41febca36864c6d26a3e9",
+  "attempts": [
+    {
+      "iteration": 1,
+      "tag": "e6-draft-replay:225dafcf0f7b47349b402d4f75eda845-1",
+      "command": [
+        "docker",
+        "build",
+        "--progress=plain",
+        "-f",
+        "/course/work/e13-241250017/minicalc-c2-stale/draft-build/iter-01/Dockerfile",
+        "-t",
+        "e6-draft-replay:225dafcf0f7b47349b402d4f75eda845-1",
+        "/course/work/e13-241250017/minicalc-c2-stale/draft-build/project"
+      ],
+      "build_exit_code": 1,
+      "failure_class": "MISSING_MAKE"
+    },
+    {
+      "iteration": 2,
+      "tag": "e6-draft-replay:225dafcf0f7b47349b402d4f75eda845-2",
+      "command": [
+        "docker",
+        "build",
+        "--progress=plain",
+        "-f",
+        "/course/work/e13-241250017/minicalc-c2-stale/draft-build/iter-02/Dockerfile",
+        "-t",
+        "e6-draft-replay:225dafcf0f7b47349b402d4f75eda845-2",
+        "/course/work/e13-241250017/minicalc-c2-stale/draft-build/project"
+      ],
+      "build_exit_code": 0,
+      "image_id": "sha256:8a16b55abd5766824e8020619617f4c201c31f48af1f03dcff0692808dbea123"
+    }
+  ],
+  "input_sha256": {
+    ".gitignore": "c7d55468c3645d0d1afad30cb3f606c7abc7f869642e5526b73d053546706b20",
+    "Dockerfile.broken": "50bcfb7b1e3e85566ca061a6b6e3aa0449112a2fe9448faffc4c07f0a03e4fcb",
+    "Makefile": "d5b33606708b140b918053ccccfa56719628619a4208be9a88b9ff19c6ce697c",
+    "README.md": "4d78d17d5d17f59d8c333b2694200ce0b5fdb5c6201dd516910993d2037baf91",
+    "include/config.h": "5b5183019759b2077df00bdafd0c687e29cecfec8b0b1d62069a1d537d79ce1a",
+    "include/legacy.h": "5cd396b369babdc0afee317b9a9548322c74785e9e615dfa852e2b0cb8d91406",
+    "include/parser.h": "eeeb7d0f2bf196b14d43f9ed3965f5db1a24fe1935e0b240d50a88d9e89886a5",
+    "include/token.h": "49be729b6f384a6002b80213f21f3d333a99d50be646b22267b592a3361e1132",
+    "include/util.h": "bb1a4a58e2eaf7adf38f95644ed3a624df7ccf9d94532e84c7626be437b68df7",
+    "src/main.c": "1e7f2dc9aadbf0fa6429b964ba3fcc2b365e6ab5fd8574ba14b0c8edd0ac3915",
+    "src/parser.c": "5fea25c42580caa2d8da97d450913f98e2a80c18f8ac25207c6a29c3f154d81b",
+    "src/token.c": "2ab5e875190fe6ee930ff6c07e3b5b224c0c52ce2de51c83bdb9d07cd17ba61e",
+    "src/util.c": "a834e4cf528b0ce7786057ec91840fe62013d1efec75e71cfa6aab334f1b4e0b"
+  },
+  "verification": {
+    "command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "--cpus",
+      "1",
+      "--memory",
+      "128m",
+      "--pids-limit",
+      "64",
+      "--cidfile",
+      "/course/work/e13-241250017/minicalc-c2-stale/draft-build/verify-container-id.txt",
+      "sha256:8a16b55abd5766824e8020619617f4c201c31f48af1f03dcff0692808dbea123"
+    ],
+    "exit_code": 0,
+    "expected_output": "7",
+    "actual_output": "7\n",
+    "output_matches": true
+  },
+  "elapsed_ms": 102260
+}

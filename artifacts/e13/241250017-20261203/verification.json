@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "inih": {
+    "base": "aafc740a2cac05a74541abede93b7d59ed23b87f",
+    "target": "3aadb81763c79651e4dfa99b725ba921ee2b8a39",
+    "job_id": "job-87e3172009c840f0a59d67f2341df528",
+    "trace_id": "trace-f8f376a964844575a799fd708395ff6d",
+    "output": "1",
+    "missing_after_recheck": 0,
+    "patch_sha256": "2c9db75d9a84e3271257c94bae1fa67dd007c455d1db920c2d94b0ae92b5b4ac"
+  },
+  "minicalc_c2": {
+    "base": "e3a1eda0965e545d96467d275bccaf78c890fcac",
+    "old_target": "f863c2deff1bd95e56f1578b872ae6aa26e3bfc8",
+    "new_target": "f443489d753d1e139e239f988a7f1cb1ee88bb56",
+    "old_job_id": "job-165e91295984426abba076e7056a7cf3",
+    "old_trace_id": "trace-47c8bf8fc895424fbedc621ceac24209",
+    "original_incremental_report_sha256": "76b3a1b8cf22259e0f6854a4ef315751a4db8d0ff7c3f9111bc63e1a49aa9078",
+    "fixed_report_sha256": "16a39de1209bc914544168393b0bb3159c96a902fa344fd8798d17e7a794afd9",
+    "job_id": "job-621e48eb64b341fbaf7cff884080f8cd",
+    "trace_id": "trace-2956bb5019cb476f9f98760ad88f4e1f",
+    "error_code": "STALE_REPORT",
+    "original_report_unchanged": true,
+    "fixed_report_unchanged": true,
+    "exit_code": 1
+  }
+}
