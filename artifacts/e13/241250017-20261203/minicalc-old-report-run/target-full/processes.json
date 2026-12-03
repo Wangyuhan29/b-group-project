@@ -1,0 +1,130 @@
+[
+  {
+    "pid": 261,
+    "parent": null,
+    "executables": [
+      "/usr/bin/make"
+    ],
+    "job_pid": null
+  },
+  {
+    "pid": 262,
+    "parent": 261,
+    "executables": [
+      "/usr/bin/gcc"
+    ],
+    "job_pid": 262
+  },
+  {
+    "pid": 263,
+    "parent": 262,
+    "executables": [
+      "/usr/libexec/gcc/x86_64-linux-gnu/14/cc1"
+    ],
+    "job_pid": 262
+  },
+  {
+    "pid": 264,
+    "parent": 262,
+    "executables": [
+      "/usr/bin/as"
+    ],
+    "job_pid": 262
+  },
+  {
+    "pid": 265,
+    "parent": 261,
+    "executables": [
+      "/usr/bin/gcc"
+    ],
+    "job_pid": 265
+  },
+  {
+    "pid": 266,
+    "parent": 265,
+    "executables": [
+      "/usr/libexec/gcc/x86_64-linux-gnu/14/cc1"
+    ],
+    "job_pid": 265
+  },
+  {
+    "pid": 267,
+    "parent": 265,
+    "executables": [
+      "/usr/bin/as"
+    ],
+    "job_pid": 265
+  },
+  {
+    "pid": 268,
+    "parent": 261,
+    "executables": [
+      "/usr/bin/gcc"
+    ],
+    "job_pid": 268
+  },
+  {
+    "pid": 269,
+    "parent": 268,
+    "executables": [
+      "/usr/libexec/gcc/x86_64-linux-gnu/14/cc1"
+    ],
+    "job_pid": 268
+  },
+  {
+    "pid": 270,
+    "parent": 268,
+    "executables": [
+      "/usr/bin/as"
+    ],
+    "job_pid": 268
+  },
+  {
+    "pid": 271,
+    "parent": 261,
+    "executables": [
+      "/usr/bin/gcc"
+    ],
+    "job_pid": 271
+  },
+  {
+    "pid": 272,
+    "parent": 271,
+    "executables": [
+      "/usr/libexec/gcc/x86_64-linux-gnu/14/cc1"
+    ],
+    "job_pid": 271
+  },
+  {
+    "pid": 273,
+    "parent": 271,
+    "executables": [
+      "/usr/bin/as"
+    ],
+    "job_pid": 271
+  },
+  {
+    "pid": 274,
+    "parent": 261,
+    "executables": [
+      "/usr/bin/gcc"
+    ],
+    "job_pid": 274
+  },
+  {
+    "pid": 275,
+    "parent": 274,
+    "executables": [
+      "/usr/libexec/gcc/x86_64-linux-gnu/14/collect2"
+    ],
+    "job_pid": 274
+  },
+  {
+    "pid": 276,
+    "parent": 275,
+    "executables": [
+      "/usr/bin/ld"
+    ],
+    "job_pid": 274
+  }
+]

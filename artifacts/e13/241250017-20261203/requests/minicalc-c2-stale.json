@@ -1,0 +1,13 @@
+{
+  "mode": "e11-b",
+  "repo": "/course/data/e13-personal/minicalc/repo",
+  "base": "e3a1eda0965e545d96467d275bccaf78c890fcac",
+  "target": "f443489d753d1e139e239f988a7f1cb1ee88bb56",
+  "profile": "minicalc",
+  "candidate": "/course/data/e13-personal/minicalc/candidate.Dockerfile",
+  "broken_dockerfile": "/course/data/e13-personal/minicalc/Dockerfile.broken",
+  "fixed_report": "/course/data/e13-personal/minicalc/old-fixed-md.json",
+  "fixed_report_sha256": "16a39de1209bc914544168393b0bb3159c96a902fa344fd8798d17e7a794afd9",
+  "expected_output": "7",
+  "build_timeout": 600
+}

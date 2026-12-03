@@ -1,0 +1,3 @@
+学号,用例,base,target,job_id,trace_id,实际结果,原始结果路径
+241250017,inih,aafc740a2cac05a74541abede93b7d59ed23b87f,3aadb81763c79651e4dfa99b725ba921ee2b8a39,job-87e3172009c840f0a59d67f2341df528,trace-f8f376a964844575a799fd708395ff6d,SUCCEEDED;stdout=1;无MISSING,../../artifacts/e13/241250017-20261203/inih/result.json
+241250017,Minicalc C2旧报告拒绝,e3a1eda0965e545d96467d275bccaf78c890fcac,f443489d753d1e139e239f988a7f1cb1ee88bb56,job-621e48eb64b341fbaf7cff884080f8cd,trace-2956bb5019cb476f9f98760ad88f4e1f,FAILED/STALE_REPORT;exit=1;原报告字节不变,../../artifacts/e13/241250017-20261203/minicalc-c2-stale/result.json
