@@ -50,14 +50,21 @@ jobs:
           set -euo pipefail
           export E14_ROOT="$PWD" E14_IMAGE=course-e11e12:999999999
           export E14_UID="$(id -u)" E14_GID="$(id -g)" E14_DOCKER_GID="$(stat -c %g /var/run/docker.sock)"
-          docker compose -f labs/e13e14/compose.yaml -p e14-ci up -d --wait
-          if ! python3 labs/e13e14/orchestrate.py --request data/integration-sample/e12.json --out work/ci-e14; then
-            docker compose -f labs/e13e14/compose.yaml -p e14-ci logs --no-color > work/ci-e14-services.log
+          if ! docker compose -f labs/e13e14/compose.yaml -p e14-ci up -d --wait; then
+            echo "::error::E14 services did not become healthy"
             exit 1
           fi
-          python3 labs/e13e14/scan_runtime_logs.py work/ci-e14
-          docker compose -f labs/e13e14/compose.yaml -p e14-ci logs --no-color > work/ci-e14-services.log
-          python3 labs/e13e14/scan_runtime_logs.py work/ci-e14-services.log
+          if ! python3 labs/e13e14/orchestrate.py --request data/integration-sample/e12.json --out work/ci-e14; then
+            python3 -c 'import json; from pathlib import Path; p=Path("work/ci-e14/result.json"); print("::error::" + str(json.loads(p.read_text()).get("error", "E14 fixture failed")).replace("\n", " ") if p.exists() else "::error::E14 fixture failed before creating a result")'
+            exit 1
+          fi
+      - name: Preserve service logs
+        if: always()
+        run: |
+          mkdir -p work
+          E14_ROOT="$PWD" E14_IMAGE=course-e11e12:999999999 docker compose -f labs/e13e14/compose.yaml -p e14-ci logs --no-color > work/ci-e14-services.log
+      - name: Scan classroom run evidence
+        run: python3 labs/e13e14/scan_runtime_logs.py work/ci-e14 work/ci-e14-services.log
       - name: Stop only this Compose project
         if: always()
         run: |
