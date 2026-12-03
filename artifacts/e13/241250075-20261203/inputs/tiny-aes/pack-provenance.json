@@ -1,0 +1,13 @@
+{
+  "pack_dir": "data/e13-personal/tiny-aes",
+  "source": "leader shared dir /root/241250086/e13-c1.drM217/to-a03/H3-tiny-aes (read-only copy)",
+  "sha256": {
+    "H3-tiny-aes.bundle": "8bb0f1261ab9a2bbbe0c2e5bdcff32e0bb2cd22c26471ecae974222fdfd1d25e",
+    "UPSTREAM.md": "775a3bacabd697eff104c95c45833f3dcebc9c5a77daf5fb9a329cc20217dc66",
+    "candidate.Dockerfile": "08305c26b934d66ed96bd0ea149a597fcbe0be23d363511ab75037c51476eee9",
+    "request-e12.json": "362ee5cea5ffd78e1e0e75afe16fce547b92311a8692c2b8dc9dbdb80ec93396"
+  },
+  "bundle_head": "5640bb69a01e64559207e9f74d15a9ae71a4d0f3",
+  "base_commit": "dc8099306d7023b7337328d718149973e7b17978",
+  "upstream_md": "Original project: https://github.com/kokke/tiny-AES-c\nPinned upstream commit: 23856752fbd139da0b8ca6e471a13d5bcc99a08d\nThe course fixture retains the upstream core and license; main.c, Makefile, Dockerfile and the helper wrapper are course additions.\nUpstream file hashes: {\"aes.h\": \"9f74a4de3bd11621ff6e8fb9b352b060f699e6c1c67f81a22d104aacad61a23b\", \"helper.c\": \"f7f78b44654efd3542b6886923dd05194286807ebcfeb078ea05d21fe901ee9e\"}\n"
+}

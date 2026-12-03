@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "tiny_aes": {
+    "base": "dc8099306d7023b7337328d718149973e7b17978",
+    "target": "5640bb69a01e64559207e9f74d15a9ae71a4d0f3",
+    "job_id": "job-43b9261a72c24d0b9ea2aca8680d8126",
+    "trace_id": "trace-b03ed78a5f46409eb71e98d5443ec58e",
+    "output": "1\n",
+    "stages": [
+      "draft",
+      "full-check",
+      "incremental-check",
+      "repair",
+      "recheck"
+    ],
+    "incremental_findings": [
+      {
+        "type": "MISSING",
+        "target": "helper.o",
+        "dependency": "extra.h"
+      }
+    ],
+    "incremental_added": [
+      [
+        "MISSING",
+        "helper.o",
+        "extra.h"
+      ]
+    ],
+    "repair_plan": [
+      {
+        "target": "helper.o",
+        "dependency": "extra.h",
+        "style": "direct"
+      }
+    ],
+    "missing_after_recheck": 0,
+    "patch_sha256": "ccd510fc4ebbd03405bf0f0e73c1624e9d5a88480de0820aebe8f781e41773b5"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-43b9261a72c24d0b9ea2aca8680d8126",
+  "trace_id": "trace-b03ed78a5f46409eb71e98d5443ec58e",
+  "kind": "recheck",
+  "commit": "5640bb69a01e64559207e9f74d15a9ae71a4d0f3",
+  "status": "SUCCEEDED",
+  "data": {
+    "validation": {
+      "accepted": true,
+      "checks": {
+        "patch_applies": true,
+        "build": true,
+        "test": true,
+        "header_change": true,
+        "no_missing": true
+      },
+      "error": null,
+      "source_unchanged": false,
+      "rollback": false
+    },
+    "findings": [],
+    "patched_makefile_sha256": "2a8a23e53c19bffbc8e89c406b233157b2aef38dbdff65920df5ed4e5d934350"
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-43b9261a72c24d0b9ea2aca8680d8126/validation/validation.json",
+      "sha256": "0aedd844e45d87669ff3c7ad42fcb15414453a14882df2fa6335997367390c37",
+      "bytes": 223
+    },
+    {
+      "uri": "artifact://job-43b9261a72c24d0b9ea2aca8680d8126/final-full/findings.json",
+      "sha256": "41cb698fb5ec1e9b36291782b02cb753ee41754c97ffa4aad3463f582d8f4493",
+      "bytes": 1905
+    }
+  ]
+}
