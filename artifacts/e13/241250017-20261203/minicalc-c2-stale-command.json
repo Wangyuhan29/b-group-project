@@ -1,0 +1,8 @@
+[
+  "/usr/local/bin/python3",
+  "/course/labs/e11e12/pipeline.py",
+  "--request",
+  "/course/work/e13-241250017/requests/minicalc-c2-stale.json",
+  "--out",
+  "/course/work/e13-241250017/minicalc-c2-stale"
+]

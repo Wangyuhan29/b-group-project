@@ -1,0 +1,1 @@
+{"passed": true, "job_id": "job-43b9261a72c24d0b9ea2aca8680d8126", "trace_id": "trace-b03ed78a5f46409eb71e98d5443ec58e", "findings": [{"type": "MISSING", "target": "helper.o", "dependency": "extra.h"}], "added": [["MISSING", "helper.o", "extra.h"]], "missing_after_recheck": 0}

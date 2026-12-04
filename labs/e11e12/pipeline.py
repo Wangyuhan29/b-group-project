@@ -114,6 +114,8 @@ def execute(request, out, job_id=None):
                 broken=Path(request['broken_dockerfile']).resolve()
                 (target/'Dockerfile.broken').write_bytes(broken.read_bytes())
             draft=auto_build(target,candidate,out/'draft-build',request.get('expected_output','1'),timeout=request.get('build_timeout',600))
+            if draft['status'] == 'TIMED_OUT':
+                raise subprocess.TimeoutExpired('DRAFT Docker build', request.get('build_timeout', 600))
             if draft['status']!='SUCCEEDED':
                 raise Failure('DRAFT_FAILED',draft.get('error','Inspect draft-build logs'))
             stage('draft',target_sha,draft,[out/'draft-build/result.json'])
@@ -137,7 +139,11 @@ def execute(request, out, job_id=None):
         else:
             # E11-B still consumes a fixed MD input, separately from A's live output.
             fixed=Path(request['fixed_report'])
-            envelope=json.loads(fixed.read_text(encoding='utf-8'))
+            report_bytes = fixed.read_bytes()
+            expected_hash = request.get('fixed_report_sha256')
+            if expected_hash is not None and hashlib.sha256(report_bytes).hexdigest() != expected_hash:
+                raise Failure('ARTIFACT_HASH_MISMATCH', 'Fixed report content changed during transfer')
+            envelope = json.loads(report_bytes.decode('utf-8'))
             check_envelope(envelope,target_sha,'fixed-md')
             current=envelope['data']
             if current.get('commit') != target_sha:
